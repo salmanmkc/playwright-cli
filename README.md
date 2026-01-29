@@ -190,10 +190,27 @@ playwright-cli tab-select <index>       # select a browser tab
 
 ```bash
 playwright-cli console [min-level]      # list console messages
-playwright-cli network                  # list all network requests since loading the page
 playwright-cli run-code <code>          # run playwright code snippet
+playwright-cli network                  # list all network requests since loading the page
 playwright-cli tracing-start            # start trace recording
 playwright-cli tracing-stop             # stop trace recording
+playwright-cli video-start              # start video recording
+playwright-cli video-stop               # stop video recording
+```
+
+### Configuration
+
+```bash
+playwright-cli config [config]          # restart session with new config, defaults to `playwright-cli.json`
+```
+
+### Sessions
+
+```bash
+playwright-cli session-list             # list all sessions
+playwright-cli session-stop [name]      # stop session
+playwright-cli session-stop-all         # stop all sessions
+playwright-cli session-delete [name]    # delete session data
 ```
 <!-- END GENERATED CLI HELP -->
 
